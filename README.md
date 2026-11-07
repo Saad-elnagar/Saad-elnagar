@@ -90,15 +90,19 @@ An ASP.NET Core MVC project for employee and department management.
 
 ## 🌍 Open-Source Contributions
 
-I also work in existing codebases, investigate issues, and submit focused fixes with relevant validation.
+I contribute to established projects by investigating real issues, making focused fixes, and validating changes with tests or build checks. My contributions include .NET libraries, developer tools, and application codebases.
 
 | Project | Contribution | Status |
 |---|---|---|
-| [TUnit #7234](https://github.com/thomhurst/TUnit/pull/7234) | Removed unused legacy JSON output code, obsolete models, skipped tests, and unsupported CLI documentation. | **Merged** |
-| [Beekeeper Studio #4883](https://github.com/beekeeper-studio/beekeeper-studio/pull/4883) | Improved compatibility when older Redis servers do not support `MEMORY USAGE`; added regression tests. | **Merged** |
-| [SkiaSharp #5403](https://github.com/mono/SkiaSharp/pull/5403) | Removed an obsolete third-party license notice from generated dependency information. | **Open PR** |
+| [Entity Framework Core #39364](https://github.com/dotnet/efcore/pull/39364) | Added range validation and regression tests for out-of-range SQL Server `TimeSpan` literals. | **Merged** |
+| [Nocturne #2426](https://github.com/nightscout/nocturne/pull/2426) | Corrected OAuth introspection JSON field names to match RFC 7662; restored a previously quarantined test. | **Merged** |
+| [SkiaSharp #5403](https://github.com/mono/SkiaSharp/pull/5403) | Removed an obsolete third-party dependency notice from generated dependency information. | **Merged** |
+| [Filee #525](https://github.com/KnifeLemon/Filee/pull/525) | Contributed a theme-preview toggle fix. | **Merged** |
+| [TUnit #7234](https://github.com/thomhurst/TUnit/pull/7234) | Removed the unused legacy JSON output implementation, obsolete models, skipped tests, and unsupported CLI documentation. | **Merged** |
+| [Beekeeper Studio #4883](https://github.com/beekeeper-studio/beekeeper-studio/pull/4883) | Improved compatibility with older Redis servers that do not support `MEMORY USAGE`; added regression tests. | **Merged** |
+| [Lagebuch #802](https://github.com/CodeForFire/lagebuch/pull/802) | Fixed checklist-template column alignment and added a changelog entry. | **Open PR** |
 
-[See my open-source contribution log →](https://github.com/Saad-elnagar/open-source-contributions)
+[Explore the full contribution log →](https://github.com/Saad-elnagar/open-source-contributions)
 
 ## 🧰 Tech Stack
 
