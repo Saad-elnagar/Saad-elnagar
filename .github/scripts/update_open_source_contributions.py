@@ -128,14 +128,31 @@ def render_contributions(payload: dict) -> str:
 
 
 def main() -> None:
-    if not TOKEN:
-        raise RuntimeError("GITHUB_TOKEN is required to query merged pull requests.")
-
     readme = README.read_text(encoding="utf-8")
-    if readme.count(START_MARKER) != 1 or readme.count(END_MARKER) != 1:
+    start_count = readme.count(START_MARKER)
+    end_count = readme.count(END_MARKER)
+
+    if start_count == 0 and end_count == 0:
+        # The profile README is curated by hand, so there is no generated
+        # section to refresh. Skip cleanly instead of failing the workflow.
+        print(
+            "README.md has no OPEN_SOURCE_CONTRIBUTIONS markers, so the "
+            "contributions section is maintained by hand. Nothing to update."
+        )
+        print(
+            "::notice title=Contributions section is hand-maintained::"
+            f"Add {START_MARKER} and {END_MARKER} around the section in "
+            "README.md to re-enable the automatic refresh."
+        )
+        return
+
+    if start_count != 1 or end_count != 1:
         raise RuntimeError(
             "Expected exactly one pair of contribution markers in README.md."
         )
+
+    if not TOKEN:
+        raise RuntimeError("GITHUB_TOKEN is required to query merged pull requests.")
 
     payload = fetch_merged_external_prs()
     generated = render_contributions(payload)
