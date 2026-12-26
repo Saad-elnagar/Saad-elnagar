@@ -1,7 +1,8 @@
-# Saad Elnagar
+![Saad Elnagar](assets/banner.png)
 
-I build backend applications with C#, ASP.NET Core, and SQL Server. I also contribute to open-source .NET projects. I'm currently studying distributed systems.
+**Backend developer · C# · ASP.NET Core · SQL Server**  
+<sub>Currently studying distributed systems.</sub>
 
-**Projects:** [Talabat](https://github.com/Saad-elnagar/Talabat) · [Inventory Management](https://github.com/Saad-elnagar/InventoryManagement)
+**Projects**: [Talabat](https://github.com/Saad-elnagar/Talabat) · [Inventory Management](https://github.com/Saad-elnagar/InventoryManagement)
 
-**Open source:** [MudBlazor #14624](https://github.com/MudBlazor/MudBlazor/pull/14624) · Entity Framework Core · SkiaSharp
+**Merged fixes**: [EF Core](https://github.com/dotnet/efcore/pull/39364) · [MudBlazor](https://github.com/MudBlazor/MudBlazor/pull/14624) · [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio/pull/4883)
